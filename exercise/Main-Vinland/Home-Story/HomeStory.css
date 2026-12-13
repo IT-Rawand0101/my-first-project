@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+main{
+    background-color:rgb(56, 56, 56);
+    padding: 10px;
+    display:grid;
+    grid-template-columns: repeat(5,150px);
+    grid-auto-rows: 300px;
+    grid-column-gap:80px;
+    min-height:100vh;
+    height: auto;
+}
+.text{
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 1s;
+    cursor:pointer;
+    text-decoration: none;
+}
+.text:hover{
+    transform: scale(1.04);
+}
+.text span{
+    font-size: 2rem;
+    color:white;
+    text-shadow: 0px 0px 10px black;
+    backdrop-filter: blur(30);
+}
+.text img{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px black;
+}
+footer{
+    width:100%;
+    min-height: 250px;
+    height:250px;
+    background-color: rgb(27, 27, 27);
+    position: relative;
+    padding: 1.5rem;
+}
+footer #stuf-text{
+    width:100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-row-gap:10px;
+}
+footer #stuf-text a{
+    color:rgb(160, 158, 158);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color .7s;
+}
+footer #stuf-text a:hover{
+    color:rgb(43, 41, 41)
+}
+footer #images-in-footer{
+    width:auto;
+    display: flex;
+    justify-content: end;
+}
+footer #images-in-footer img{ 
+    width:36px;
+    height:36px;
+    cursor: pointer;
+    transition: filter 1s;
+    margin: 0 3rem .7rem 0;
+}
+footer #images-in-footer img:hover{
+    filter: drop-shadow(0 0 7px white) ;
+}
+footer #made-by{
+    font-weight: 600;
+    color:aliceblue;
+}
+footer #philosophy{
+    /* background-color: red; */
+    font-weight: 600;
+    font-size: 2.5rem;
+    padding: .5rem 0 .5rem;
+    text-align: center;
+    color:cornsilk
+}
+footer #philosophy #philosophy-name{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family:'Gill Snass';
+    margin-left: 1.5rem;
+}
+footer #copy-right{
+    margin-top: 1rem;
+    font-weight: 600;
+}

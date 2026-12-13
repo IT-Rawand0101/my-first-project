@@ -1,0 +1,359 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    width:100%;
+    min-height: 50vh;
+    padding: 15px;
+    background-repeat: no-repeat;
+    border:3px solid none;
+    display:flex;
+    position: relative;
+}
+header::after{
+    content: "";
+    border:3px solid none;
+    position: absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(to bottom,transparent,#718355);
+}
+header #text-content{
+    color:white;
+    white-space:pre-wrap;
+    margin-left:20px;
+    width:100%;
+    height:100%;
+    line-height: 30px;
+    z-index: 1;
+    user-select: none;
+    
+}
+
+header #book-cover{
+    width:250px;
+    height:300px;
+    border-radius: 10px;
+    border:3px solid none;
+    margin-top: 30px;
+    z-index: 2;
+}
+#vinland{
+    line-height: 50px;
+    font-size:1.5rem;
+    font-weight: 900;
+}
+#Status{
+    color:rgb(0, 255, 0);
+    font-weight: 600;
+}
+#summary{
+    line-height: 50px;
+    background-color: gray;
+    border-radius: 6px;
+    border: 3px solid none;
+    font-size:1.1rem;
+    font-weight: 600;
+}
+#explain-summary{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-justify: newspaper;
+    user-select: text;
+    font-weight: 600;
+}
+#explain-summary::selection{
+    color:#E9F5DB;
+    background-color: #718355;
+}
+#logo-of-vinland{
+    width:100px;
+    height:60px;
+    filter:brightness(2);
+    margin-top:-10px;
+    user-select: none;
+    margin: 10px 0px 10px 0px;
+}
+#chapters-volume{
+margin-top: -20px;
+}
+main{
+    padding-top:3rem;
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr;
+    gap:1rem;
+    height: 100%;
+    width:100%;
+    display:grid;
+    background: linear-gradient(to bottom,#718355,#87986A,#97A97C);
+}
+main section{
+margin-left: 2rem;
+}
+main #CHapters{
+    border:none;
+    width:100%;
+    height:auto;
+}
+#CHapters #title-of-menu-chapter{
+    text-align: center;
+    color:white;
+    margin: 10px 0px 10px 0px;
+    font-size: 3rem;
+    font-weight: 600;
+    user-select: none;
+}
+#CHapters .Chosing-chapter{
+    color:white;
+    width:100%;
+    height:auto;
+    background-color: transparent;
+    border-radius: .5;
+    border:none;
+    border-bottom:2px solid grey;
+    position: relative;
+    transition: background-color 1.5s;
+    cursor: pointer;
+    border-radius: .7rem;
+    border-bottom-left-radius: none;
+    margin:.7rem 0 .7rem 0;
+}
+#CHapters .Chosing-chapter:hover{
+    background-color:#E9F5DB;
+    border-radius: .7rem;
+}
+.Chosing-chapter .cover-of-chosing-chapter{
+    width:200px;
+    height:150px;
+    margin: 1rem 0 .5rem .5rem;
+    border-radius: 15px;
+}
+.Chosing-chapter .chosing-chapter-text{
+    margin-top: 10px;
+    position: absolute;
+    top:10px;
+    left:100px;
+    margin-left: 8rem;
+    width:auto;
+    height:auto;
+    white-space: pre-wrap;
+}
+.chosing-chapter-text .number-of-chapters{
+    color:white;
+    font-family: fantasy;
+    font-size: 1.5rem;
+    cursor: default;
+    transition: color 1.5s;
+}
+.chosing-chapter-text .date{
+    font-size: 1rem;
+    color:black;
+    margin-left:1rem;
+    cursor: default;
+    font-weight: 600;
+}
+.Chosing-chapter .chapters-name{
+    color:rgb(219, 212, 212);
+    margin-top:10px;
+    font-family: Impact;
+    font-size: 1.5rem;
+    cursor: default;
+    transition: color 1.5s;
+}
+.Chosing-chapter:hover .chapters-name{
+    color:#87986A;
+}
+.Chosing-chapter:hover .number-of-chapters{
+    color:#97A97C;
+}
+.Chosing-chapter .icon-downlaod{
+    position: absolute;
+    top:50px;
+    right:0px;
+    font-size: 3rem;
+    cursor: pointer;
+    transition: color .5s,transform .5s;
+
+}
+.Chosing-chapter .icon-downlaod:hover{
+    color:black;
+    transform: scale(1.1);
+}
+main #another{
+    padding-top:5rem;
+    background: transparent;
+    border-radius: 10px;
+    border:none;
+    width:90%;
+    height:100%;
+    display:grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 180px 180px 180px;
+    grid-row-gap:178px;
+    
+}
+#another #Available-lan{
+    color:white;
+}
+#Available-lan #text-lan{
+    text-align: center;
+    font-family: 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+    font-size: 1.7rem;
+    font-weight: 600;
+    user-select: none;
+}
+#Available-lan #set-lan{
+    width:80%;
+    height: 40%;
+    border:2px solid none;
+    border-radius: 10px;
+    padding:0 10px 0 10px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding:0 5px 0 5px;
+    background-color: #87986A;
+    margin:20px 0 0 30px;
+}
+#set-lan .lan-bt{
+    border-radius: 10px;
+    border:none;
+    background-color: #B5C99A;
+    color:white;
+    font-size: 1.1rem;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    padding: 10px;
+    width:100px;
+    cursor:pointer;
+    transition: background-color 1s,transform 1s,color 1s;
+}
+#set-lan .lan-bt:hover{
+    background-color: #E9F5DB;
+    transform: scale(1.07);
+    color:rgb(121, 116, 116);
+}
+#update pre{
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+    font-weight: 600;
+    color:white;
+    user-select: none;
+}
+#update #chec-copmplete{
+    margin-top: 10px;
+    width:100%;
+    height:100px;
+    background-color: #87986A;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color:white;
+    font-weight: 600;
+}
+#chec-copmplete .fa-xmark{
+    color:rgb(255, 56, 56);
+    font-size: 3rem;
+}
+#another #share{
+    background-color: transparent;
+    height:200px;
+    border-radius:10px;
+    overflow-wrap:break-word;
+}
+#share pre{
+    color:white;
+    font-size: 2rem;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    text-align:center;
+    user-select: none;
+}
+#share #select-share{
+    display:grid;
+    grid-template-columns: repeat(5,auto);
+    grid-template-rows: repeat(1,auto);
+    grid-column-gap: 50px ;
+    padding:20px 0 0 15px;
+}
+#select-share img{
+    margin-right:7px;
+    cursor: pointer;
+    transition: transform .5s;
+    width:50px;
+    height: 50px;
+}
+#select-share img:hover{
+    transform: scale(1.2);
+}
+footer{
+    width:100%;
+    min-height: 350px;
+    height:350px;
+    background-color: rgb(27, 27, 27);
+    position: relative;
+    padding: 1.5rem;
+}
+footer #stuf-text{
+    width:100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-row-gap:10px;
+}
+footer #stuf-text a{
+    color:rgb(160, 158, 158);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color .7s;
+}
+footer #stuf-text a:hover{
+    color:rgb(43, 41, 41)
+}
+footer #images-in-footer{
+    width:auto;
+    display: flex;
+    justify-content: end;
+}
+footer #images-in-footer img{ 
+    width:36px;
+    height:36px;
+    cursor: pointer;
+    transition: filter 1s;
+    margin: 0 3rem .7rem 0;
+}
+footer #images-in-footer img:hover{
+    filter: drop-shadow(0 0 7px white) ;
+}
+footer #made-by{
+    font-weight: 600;
+    color:aliceblue;
+}
+footer #philosophy{
+    font-weight: 600;
+    font-size: 2.5rem;
+    padding: .5rem 0 .5rem;
+    text-align: center;
+    color:cornsilk
+}
+footer #philosophy #philosophy-name{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family:'Gill Snass';
+    margin-left: 1.5rem;
+}
+footer #copy-right{
+    margin-top: 1rem;
+    font-weight: 600;
+}

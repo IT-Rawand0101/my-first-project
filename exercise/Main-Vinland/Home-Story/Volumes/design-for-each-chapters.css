@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+        grid-template-areas: "image-one"
+                        "image-two"
+                        "image-three";
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right,black,white,black);
+}
+body img{
+    width:50vw;
+    height:auto;
+}
